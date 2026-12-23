@@ -1,8 +1,9 @@
+
+"use strict";
+
 (function () {
-  "use strict";
+  const DESTINATION =
+    "https://search.app/?link=https://tinyurl.com/mr3bwn78";
 
-  var TARGET_URL = "https://example.com/";
-
-  window.location.replace(TARGET_URL);
-
+  window.location.replace(DESTINATION);
 })();
