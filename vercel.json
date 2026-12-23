@@ -1,0 +1,10 @@
+
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://search.app/?link=https://tinyurl.com/mr3bwn78",
+      "permanent": false
+    }
+  ]
+}
